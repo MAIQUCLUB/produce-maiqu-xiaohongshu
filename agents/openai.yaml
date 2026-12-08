@@ -1,0 +1,4 @@
+interface:
+  display_name: "麦趣社小红书图文"
+  short_description: "把麦趣社日报选题补查原文和配图，做成适合手机阅读的小红书专题滑图"
+  default_prompt: "使用 $produce-maiqu-xiaohongshu，逐条同步今天的麦趣社日报，做成带图示和启发的小红书滑图。"
